@@ -1,4 +1,4 @@
-RuneLens 0.46.0 - Third-party notices
+RuneLens 0.47.0 - Third-party notices
 This product is not affiliated with or endorsed by Grinding Gear Games.
 Item bases and trade stat identifiers (gear-lookup.tsv), craftable modifiers and essences (craft.tsv): derived from Path of Building Community (PoE2), https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2, MIT licence below. Game data (c) Grinding Gear Games.
 Microsoft.Web.WebView2 1.0.4443.33: https://www.nuget.org/packages/Microsoft.Web.WebView2, licence below.
