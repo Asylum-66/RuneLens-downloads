@@ -12,7 +12,7 @@ A read-only price, reward and build overlay for Path of Exile 2 (Windows x64).
 
 **Updating:** press **Check for updates** in the Updates card. Your settings are kept.
 
-**Problems?** If the price check finds no item, start the game normally instead of as administrator, and set it to English. For anything else, press **Copy problem report** in the Updates card and send the text to whoever gave you RuneLens.
+**Problems?** If the price check finds no item, start the game normally instead of as administrator, and set it to English. For anything else, press **Copy problem report** in the Problems card and send the text to whoever gave you RuneLens. If RuneLens will not stay open, send them `RuneLens.log` from its folder.
 
 RuneLens is a personal, noncommercial project. It isn't affiliated with or endorsed by Grinding Gear Games. It never clicks or moves the mouse. It only presses keys when you ask it to: Ctrl+C to copy the item when you press the price check or crafting hotkey, and Ctrl+F, Ctrl+V and Enter when you click a stash search. It also releases the letter key of your hotkey, so your character does not move.
 
