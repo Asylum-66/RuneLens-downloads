@@ -12,6 +12,6 @@ A read-only price, reward and build overlay for Path of Exile 2 (Windows x64).
 
 **Updating:** press **Check for updates** in the Updates card. Your settings are kept.
 
-RuneLens is a personal, noncommercial project. It isn't affiliated with or endorsed by Grinding Gear Games. It sends no input to the game.
+RuneLens is a personal, noncommercial project. It isn't affiliated with or endorsed by Grinding Gear Games. It never clicks or moves the mouse. It only presses keys when you ask it to: Ctrl+C to copy the item when you press the price check or crafting hotkey, and Ctrl+F, Ctrl+V and Enter when you click a stash search. It also releases the letter key of your hotkey, so your character does not move.
 
 `ThirdPartyNotices.txt` has the licences of the libraries inside the app, and `native-dependencies.json` lists their exact versions and sources.

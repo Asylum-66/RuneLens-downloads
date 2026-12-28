@@ -1,6 +1,6 @@
-RuneLens 0.31.0 - Third-party notices
+RuneLens 0.42.0 - Third-party notices
 This product is not affiliated with or endorsed by Grinding Gear Games.
-Item bases and trade stat identifiers (gear-lookup.tsv): derived from Path of Building Community (PoE2), https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2, MIT licence below. Game data (c) Grinding Gear Games.
+Item bases and trade stat identifiers (gear-lookup.tsv), craftable modifiers and essences (craft.tsv): derived from Path of Building Community (PoE2), https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2, MIT licence below. Game data (c) Grinding Gear Games.
 Microsoft.Web.WebView2 1.0.4443.33: https://www.nuget.org/packages/Microsoft.Web.WebView2, licence below.
 Recipe names, quantities, ordered rune facts: Path of Exile 2 Dictionary, https://poe2dictionary.com/runeshape-combinations/ (data snapshot 18 Dec 2026; Game Data Version 1.0.0c). Adapted to JSON; the source site specifies CC BY-NC-SA 3.0: https://creativecommons.org/licenses/by-nc-sa/3.0/. Community data only, noncommercial. No game art included.
 Price data: https://poe.ninja/poe2/ and https://poe2scout.com/; unaffiliated. Exchange-pair market rates and explicitly marked converted estimates, no sale guarantees. Currency thumbnails are fetched at runtime from https://assets.poe.ninja/ using provider image-metadata URLs. No game artwork is bundled; item artwork belongs to its respective rights holders.
@@ -12704,3 +12704,28 @@ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
 THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+----- Exiled Exchange 2 / Awakened PoE Trade -----
+Reference for the copied item format; rune and soul core effects (Data/runes.tsv), socket limits and the order of the damage calculation; sample item texts used by the tests (tests/item-texts.txt): https://github.com/Kvan7/Exiled-Exchange-2
+
+MIT License
+
+Copyright (c) 2020 Alexander Drozdov
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
