@@ -1,4 +1,4 @@
-RuneLens 0.52.0 - Third-party notices
+RuneLens 0.53.0 - Third-party notices
 This product is not affiliated with or endorsed by Grinding Gear Games.
 Item bases and trade stat identifiers (gear-lookup.tsv), craftable modifiers and essences (craft.tsv): derived from Path of Building Community (PoE2), https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2, MIT licence below. Game data (c) Grinding Gear Games.
 Microsoft.Web.WebView2 1.0.4443.33: https://www.nuget.org/packages/Microsoft.Web.WebView2, licence below.
@@ -12706,7 +12706,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ----- Exiled Exchange 2 / Awakened PoE Trade -----
-Reference for the copied item format; rune and soul core effects (Data/runes.tsv), socket limits and the order of the damage calculation; sample item texts used by the tests (tests/item-texts.txt): https://github.com/Kvan7/Exiled-Exchange-2
+Reference for the copied item format; rune and soul core effects (Data/runes.tsv), socket limits and the order of the damage calculation; groups of related items (Data/related.tsv); sample item texts used by the tests (tests/item-texts.txt): https://github.com/Kvan7/Exiled-Exchange-2
 
 MIT License
 
