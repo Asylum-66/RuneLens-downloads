@@ -1,3 +1,5 @@
+<img src="RuneLens.png" alt="RuneLens" width="640">
+
 # RuneLens
 
 A read-only price, reward and build overlay for Path of Exile 2 (Windows x64).
