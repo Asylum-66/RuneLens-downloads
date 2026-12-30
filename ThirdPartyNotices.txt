@@ -1,9 +1,9 @@
-RuneLens 0.63.0 - Third-party notices
+RuneLens 1.3 - Third-party notices
 This product is not affiliated with or endorsed by Grinding Gear Games.
 Item bases and trade stat identifiers (gear-lookup.tsv), craftable modifiers and essences (craft.tsv): derived from Path of Building Community (PoE2), https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2, MIT licence below. Game data (c) Grinding Gear Games.
 Microsoft.Web.WebView2 1.0.4443.33: https://www.nuget.org/packages/Microsoft.Web.WebView2, licence below.
 Recipe names, quantities, ordered rune facts: Path of Exile 2 Dictionary, https://poe2dictionary.com/runeshape-combinations/ (data snapshot 18 Dec 2026; Game Data Version 1.0.0c). Adapted to JSON; the source site specifies CC BY-NC-SA 3.0: https://creativecommons.org/licenses/by-nc-sa/3.0/. Community data only, noncommercial. No game art included.
-Price data: https://poe.ninja/poe2/ and https://poe2scout.com/; unaffiliated. Exchange-pair market rates and explicitly marked converted estimates, no sale guarantees. Currency thumbnails are fetched at runtime from https://assets.poe.ninja/ using provider image-metadata URLs. No game artwork is bundled; item artwork belongs to its respective rights holders.
+Price data: https://poe.ninja/poe2/ and https://poe2scout.com/; unaffiliated. Exchange-pair market rates and explicitly marked converted estimates, no sale guarantees. Currency thumbnails are fetched at runtime from https://assets.poe.ninja/ using provider image-metadata URLs. Item artwork is fetched at runtime and belongs to its respective rights holders. The backdrops behind the Ritual and Runeshape scans (scan-rite.jpg, scan-metal.jpg) are adapted from Path of Exile 2 stash tab backgrounds, (c) Grinding Gear Games.
 Tesseract OCR 5.5.5, Apache 2.0: https://github.com/tesseract-ocr/tesseract. English model: https://github.com/tesseract-ocr/tessdata_fast/tree/4.1.0 (Apache 2.0).
 Native binary provenance: MSYS2 UCRT64 repository, fetched using repository metadata SHA-256 hashes. Source and build recipe URLs and exact package names below. Original source ZIP provides rebuild script; libraries are replaceable by rebuilding.
 
