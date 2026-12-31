@@ -1,4 +1,4 @@
-RuneLens 1.23 - Third-party notices
+RuneLens 1.24 - Third-party notices
 This product is not affiliated with or endorsed by Grinding Gear Games.
 Item bases and trade stat identifiers (gear-lookup.tsv), craftable modifiers and essences (craft.tsv), corruption enchantments (corruptions.tsv): derived from Path of Building Community (PoE2), https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2, MIT licence below. Game data (c) Grinding Gear Games.
 Item descriptions (item-about.tsv): game texts by Grinding Gear Games, taken from the data export at https://repoe-fork.github.io/poe2/. Unique item texts: https://poe.ninja/poe2/.
